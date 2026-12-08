@@ -36,12 +36,148 @@ namespace proyecto_Final_de_German
 		/// </summary>
 		private void InitializeComponent()
 		{
+			this.dgvUsuarios = new System.Windows.Forms.DataGridView();
+			this.btnLimpiar = new System.Windows.Forms.Button();
+			this.btnEliminar = new System.Windows.Forms.Button();
+			this.btnEditar = new System.Windows.Forms.Button();
+			this.btnGuardar = new System.Windows.Forms.Button();
+			this.txtClave = new System.Windows.Forms.TextBox();
+			this.txtUsuario = new System.Windows.Forms.TextBox();
+			this.txtID = new System.Windows.Forms.TextBox();
+			this.label3 = new System.Windows.Forms.Label();
+			this.label2 = new System.Windows.Forms.Label();
+			this.label1 = new System.Windows.Forms.Label();
+			((System.ComponentModel.ISupportInitialize)(this.dgvUsuarios)).BeginInit();
+			this.SuspendLayout();
+			// 
+			// dgvUsuarios
+			// 
+			this.dgvUsuarios.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+			this.dgvUsuarios.Location = new System.Drawing.Point(1, 184);
+			this.dgvUsuarios.Name = "dgvUsuarios";
+			this.dgvUsuarios.Size = new System.Drawing.Size(438, 133);
+			this.dgvUsuarios.TabIndex = 21;
+			// 
+			// btnLimpiar
+			// 
+			this.btnLimpiar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnLimpiar.Location = new System.Drawing.Point(276, 154);
+			this.btnLimpiar.Name = "btnLimpiar";
+			this.btnLimpiar.Size = new System.Drawing.Size(51, 24);
+			this.btnLimpiar.TabIndex = 20;
+			this.btnLimpiar.Text = "Limpiar";
+			this.btnLimpiar.UseVisualStyleBackColor = true;
+			// 
+			// btnEliminar
+			// 
+			this.btnEliminar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnEliminar.Location = new System.Drawing.Point(220, 154);
+			this.btnEliminar.Name = "btnEliminar";
+			this.btnEliminar.Size = new System.Drawing.Size(50, 24);
+			this.btnEliminar.TabIndex = 19;
+			this.btnEliminar.Text = "Eliminar";
+			this.btnEliminar.UseVisualStyleBackColor = true;
+			// 
+			// btnEditar
+			// 
+			this.btnEditar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnEditar.Location = new System.Drawing.Point(164, 155);
+			this.btnEditar.Name = "btnEditar";
+			this.btnEditar.Size = new System.Drawing.Size(50, 23);
+			this.btnEditar.TabIndex = 18;
+			this.btnEditar.Text = "Editar";
+			this.btnEditar.UseVisualStyleBackColor = true;
+			// 
+			// btnGuardar
+			// 
+			this.btnGuardar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnGuardar.Location = new System.Drawing.Point(103, 155);
+			this.btnGuardar.Name = "btnGuardar";
+			this.btnGuardar.Size = new System.Drawing.Size(50, 23);
+			this.btnGuardar.TabIndex = 17;
+			this.btnGuardar.Text = "Guardar";
+			this.btnGuardar.UseVisualStyleBackColor = true;
+			// 
+			// txtClave
+			// 
+			this.txtClave.Location = new System.Drawing.Point(211, 126);
+			this.txtClave.Name = "txtClave";
+			this.txtClave.Size = new System.Drawing.Size(100, 20);
+			this.txtClave.TabIndex = 16;
+			// 
+			// txtUsuario
+			// 
+			this.txtUsuario.Location = new System.Drawing.Point(211, 100);
+			this.txtUsuario.Name = "txtUsuario";
+			this.txtUsuario.Size = new System.Drawing.Size(100, 20);
+			this.txtUsuario.TabIndex = 15;
+			// 
+			// txtID
+			// 
+			this.txtID.Location = new System.Drawing.Point(211, 74);
+			this.txtID.Name = "txtID";
+			this.txtID.Size = new System.Drawing.Size(53, 20);
+			this.txtID.TabIndex = 14;
+			// 
+			// label3
+			// 
+			this.label3.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label3.Location = new System.Drawing.Point(132, 129);
+			this.label3.Name = "label3";
+			this.label3.Size = new System.Drawing.Size(82, 23);
+			this.label3.TabIndex = 13;
+			this.label3.Text = "CONTRASEÑA";
+			// 
+			// label2
+			// 
+			this.label2.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label2.Location = new System.Drawing.Point(155, 103);
+			this.label2.Name = "label2";
+			this.label2.Size = new System.Drawing.Size(59, 23);
+			this.label2.TabIndex = 12;
+			this.label2.Text = "USUARIO";
+			// 
+			// label1
+			// 
+			this.label1.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label1.Location = new System.Drawing.Point(184, 74);
+			this.label1.Name = "label1";
+			this.label1.Size = new System.Drawing.Size(21, 23);
+			this.label1.TabIndex = 11;
+			this.label1.Text = "ID";
 			// 
 			// frmUsuarios
 			// 
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.Text = "frmUsuarios";
+			this.ClientSize = new System.Drawing.Size(441, 319);
+			this.Controls.Add(this.dgvUsuarios);
+			this.Controls.Add(this.btnLimpiar);
+			this.Controls.Add(this.btnEliminar);
+			this.Controls.Add(this.btnEditar);
+			this.Controls.Add(this.btnGuardar);
+			this.Controls.Add(this.txtClave);
+			this.Controls.Add(this.txtUsuario);
+			this.Controls.Add(this.txtID);
+			this.Controls.Add(this.label3);
+			this.Controls.Add(this.label2);
+			this.Controls.Add(this.label1);
 			this.Name = "frmUsuarios";
+			this.Text = "frmUsuarios";
+			((System.ComponentModel.ISupportInitialize)(this.dgvUsuarios)).EndInit();
+			this.ResumeLayout(false);
+			this.PerformLayout();
 		}
+		private System.Windows.Forms.Label label1;
+		private System.Windows.Forms.Label label2;
+		private System.Windows.Forms.Label label3;
+		private System.Windows.Forms.TextBox txtID;
+		private System.Windows.Forms.TextBox txtUsuario;
+		private System.Windows.Forms.TextBox txtClave;
+		private System.Windows.Forms.Button btnGuardar;
+		private System.Windows.Forms.Button btnEditar;
+		private System.Windows.Forms.Button btnEliminar;
+		private System.Windows.Forms.Button btnLimpiar;
+		private System.Windows.Forms.DataGridView dgvUsuarios;
 	}
 }
