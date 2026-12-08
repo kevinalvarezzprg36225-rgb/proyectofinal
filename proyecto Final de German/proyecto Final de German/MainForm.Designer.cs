@@ -42,7 +42,7 @@ namespace proyecto_Final_de_German
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(409, 345);
+			this.ClientSize = new System.Drawing.Size(622, 424);
 			this.Name = "MainForm";
 			this.Text = "proyecto Final de German";
 			this.ResumeLayout(false);
