@@ -47,7 +47,7 @@ namespace proyecto_Final_de_German
 			this.label3 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label1 = new System.Windows.Forms.Label();
-			this.button1 = new System.Windows.Forms.Button();
+			this.btnBuscar = new System.Windows.Forms.Button();
 			((System.ComponentModel.ISupportInitialize)(this.dgvUsuarios)).BeginInit();
 			this.SuspendLayout();
 			// 
@@ -68,6 +68,7 @@ namespace proyecto_Final_de_German
 			this.btnLimpiar.TabIndex = 20;
 			this.btnLimpiar.Text = "Limpiar";
 			this.btnLimpiar.UseVisualStyleBackColor = true;
+			this.btnLimpiar.Click += new System.EventHandler(this.BtnLimpiarClick);
 			// 
 			// btnEliminar
 			// 
@@ -147,22 +148,22 @@ namespace proyecto_Final_de_German
 			this.label1.TabIndex = 11;
 			this.label1.Text = "ID";
 			// 
-			// button1
+			// btnBuscar
 			// 
-			this.button1.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.button1.Location = new System.Drawing.Point(317, 151);
-			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(51, 24);
-			this.button1.TabIndex = 22;
-			this.button1.Text = "Buscar";
-			this.button1.UseVisualStyleBackColor = true;
+			this.btnBuscar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.btnBuscar.Location = new System.Drawing.Point(317, 151);
+			this.btnBuscar.Name = "btnBuscar";
+			this.btnBuscar.Size = new System.Drawing.Size(51, 24);
+			this.btnBuscar.TabIndex = 22;
+			this.btnBuscar.Text = "Buscar";
+			this.btnBuscar.UseVisualStyleBackColor = true;
 			// 
 			// frmUsuarios
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(441, 319);
-			this.Controls.Add(this.button1);
+			this.Controls.Add(this.btnBuscar);
 			this.Controls.Add(this.dgvUsuarios);
 			this.Controls.Add(this.btnLimpiar);
 			this.Controls.Add(this.btnEliminar);
@@ -180,7 +181,7 @@ namespace proyecto_Final_de_German
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
-		private System.Windows.Forms.Button button1;
+		private System.Windows.Forms.Button btnBuscar;
 		private System.Windows.Forms.Label label1;
 		private System.Windows.Forms.Label label2;
 		private System.Windows.Forms.Label label3;
