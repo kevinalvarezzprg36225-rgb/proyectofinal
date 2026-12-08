@@ -28,5 +28,12 @@ namespace proyecto_Final_de_German
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void BtnLimpiarClick(object sender, EventArgs e)
+		{
+			
+			if(string.IsNullOrWhiteSpace(txtUsuario.Text) && string.IsNullOrWhiteSpace(txtClave.Text) && string.IsNullOrWhiteSpace(txtID.Text));
+				MessageBox.Show("No hay nada paea borrar");
+		}
 	}
 }
