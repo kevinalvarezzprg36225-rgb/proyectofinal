@@ -47,6 +47,7 @@ namespace proyecto_Final_de_German
 			this.label3 = new System.Windows.Forms.Label();
 			this.label2 = new System.Windows.Forms.Label();
 			this.label1 = new System.Windows.Forms.Label();
+			this.button1 = new System.Windows.Forms.Button();
 			((System.ComponentModel.ISupportInitialize)(this.dgvUsuarios)).BeginInit();
 			this.SuspendLayout();
 			// 
@@ -61,7 +62,7 @@ namespace proyecto_Final_de_German
 			// btnLimpiar
 			// 
 			this.btnLimpiar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnLimpiar.Location = new System.Drawing.Point(276, 154);
+			this.btnLimpiar.Location = new System.Drawing.Point(260, 152);
 			this.btnLimpiar.Name = "btnLimpiar";
 			this.btnLimpiar.Size = new System.Drawing.Size(51, 24);
 			this.btnLimpiar.TabIndex = 20;
@@ -71,7 +72,7 @@ namespace proyecto_Final_de_German
 			// btnEliminar
 			// 
 			this.btnEliminar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnEliminar.Location = new System.Drawing.Point(220, 154);
+			this.btnEliminar.Location = new System.Drawing.Point(204, 152);
 			this.btnEliminar.Name = "btnEliminar";
 			this.btnEliminar.Size = new System.Drawing.Size(50, 24);
 			this.btnEliminar.TabIndex = 19;
@@ -81,7 +82,7 @@ namespace proyecto_Final_de_German
 			// btnEditar
 			// 
 			this.btnEditar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnEditar.Location = new System.Drawing.Point(164, 155);
+			this.btnEditar.Location = new System.Drawing.Point(148, 152);
 			this.btnEditar.Name = "btnEditar";
 			this.btnEditar.Size = new System.Drawing.Size(50, 23);
 			this.btnEditar.TabIndex = 18;
@@ -91,7 +92,7 @@ namespace proyecto_Final_de_German
 			// btnGuardar
 			// 
 			this.btnGuardar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnGuardar.Location = new System.Drawing.Point(103, 155);
+			this.btnGuardar.Location = new System.Drawing.Point(92, 152);
 			this.btnGuardar.Name = "btnGuardar";
 			this.btnGuardar.Size = new System.Drawing.Size(50, 23);
 			this.btnGuardar.TabIndex = 17;
@@ -146,11 +147,22 @@ namespace proyecto_Final_de_German
 			this.label1.TabIndex = 11;
 			this.label1.Text = "ID";
 			// 
+			// button1
+			// 
+			this.button1.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.button1.Location = new System.Drawing.Point(317, 151);
+			this.button1.Name = "button1";
+			this.button1.Size = new System.Drawing.Size(51, 24);
+			this.button1.TabIndex = 22;
+			this.button1.Text = "Buscar";
+			this.button1.UseVisualStyleBackColor = true;
+			// 
 			// frmUsuarios
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(441, 319);
+			this.Controls.Add(this.button1);
 			this.Controls.Add(this.dgvUsuarios);
 			this.Controls.Add(this.btnLimpiar);
 			this.Controls.Add(this.btnEliminar);
@@ -168,6 +180,7 @@ namespace proyecto_Final_de_German
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
+		private System.Windows.Forms.Button button1;
 		private System.Windows.Forms.Label label1;
 		private System.Windows.Forms.Label label2;
 		private System.Windows.Forms.Label label3;
