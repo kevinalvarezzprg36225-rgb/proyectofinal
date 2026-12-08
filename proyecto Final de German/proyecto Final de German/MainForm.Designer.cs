@@ -65,6 +65,7 @@ namespace proyecto_Final_de_German
 			this.btnIngresar.TabIndex = 10;
 			this.btnIngresar.Text = "Iniciar Sesión";
 			this.btnIngresar.UseVisualStyleBackColor = true;
+			this.btnIngresar.Click += new System.EventHandler(this.BtnIngresarClick);
 			// 
 			// txtContraseña
 			// 
@@ -109,7 +110,7 @@ namespace proyecto_Final_de_German
 			this.Controls.Add(this.txtUsuario);
 			this.Controls.Add(this.label3);
 			this.Controls.Add(this.label4);
-			this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
+			this.Margin = new System.Windows.Forms.Padding(2);
 			this.Name = "MainForm";
 			this.Text = "proyecto Final de German";
 			((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
