@@ -82,6 +82,7 @@ namespace proyecto_Final_de_German
 			this.button1.Text = "Salir";
 			this.button1.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
 			this.button1.UseVisualStyleBackColor = true;
+			this.button1.Click += new System.EventHandler(this.Button1Click);
 			// 
 			// label4
 			// 
