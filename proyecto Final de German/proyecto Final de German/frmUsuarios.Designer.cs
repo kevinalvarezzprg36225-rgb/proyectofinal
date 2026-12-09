@@ -54,17 +54,20 @@ namespace proyecto_Final_de_German
 			// dgvUsuarios
 			// 
 			this.dgvUsuarios.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-			this.dgvUsuarios.Location = new System.Drawing.Point(1, 184);
+			this.dgvUsuarios.Location = new System.Drawing.Point(1, 226);
+			this.dgvUsuarios.Margin = new System.Windows.Forms.Padding(4);
 			this.dgvUsuarios.Name = "dgvUsuarios";
-			this.dgvUsuarios.Size = new System.Drawing.Size(438, 133);
+			this.dgvUsuarios.Size = new System.Drawing.Size(584, 164);
 			this.dgvUsuarios.TabIndex = 21;
+			this.dgvUsuarios.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvUsuariosCellClick);
 			// 
 			// btnLimpiar
 			// 
 			this.btnLimpiar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnLimpiar.Location = new System.Drawing.Point(260, 152);
+			this.btnLimpiar.Location = new System.Drawing.Point(347, 187);
+			this.btnLimpiar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnLimpiar.Name = "btnLimpiar";
-			this.btnLimpiar.Size = new System.Drawing.Size(51, 24);
+			this.btnLimpiar.Size = new System.Drawing.Size(68, 30);
 			this.btnLimpiar.TabIndex = 20;
 			this.btnLimpiar.Text = "Limpiar";
 			this.btnLimpiar.UseVisualStyleBackColor = true;
@@ -73,9 +76,10 @@ namespace proyecto_Final_de_German
 			// btnEliminar
 			// 
 			this.btnEliminar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnEliminar.Location = new System.Drawing.Point(204, 152);
+			this.btnEliminar.Location = new System.Drawing.Point(272, 187);
+			this.btnEliminar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnEliminar.Name = "btnEliminar";
-			this.btnEliminar.Size = new System.Drawing.Size(50, 24);
+			this.btnEliminar.Size = new System.Drawing.Size(67, 30);
 			this.btnEliminar.TabIndex = 19;
 			this.btnEliminar.Text = "Eliminar";
 			this.btnEliminar.UseVisualStyleBackColor = true;
@@ -83,86 +87,98 @@ namespace proyecto_Final_de_German
 			// btnEditar
 			// 
 			this.btnEditar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnEditar.Location = new System.Drawing.Point(148, 152);
+			this.btnEditar.Location = new System.Drawing.Point(197, 187);
+			this.btnEditar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnEditar.Name = "btnEditar";
-			this.btnEditar.Size = new System.Drawing.Size(50, 23);
+			this.btnEditar.Size = new System.Drawing.Size(67, 28);
 			this.btnEditar.TabIndex = 18;
 			this.btnEditar.Text = "Editar";
 			this.btnEditar.UseVisualStyleBackColor = true;
+			this.btnEditar.Click += new System.EventHandler(this.BtnEditarClick);
 			// 
 			// btnGuardar
 			// 
 			this.btnGuardar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnGuardar.Location = new System.Drawing.Point(92, 152);
+			this.btnGuardar.Location = new System.Drawing.Point(123, 187);
+			this.btnGuardar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnGuardar.Name = "btnGuardar";
-			this.btnGuardar.Size = new System.Drawing.Size(50, 23);
+			this.btnGuardar.Size = new System.Drawing.Size(67, 28);
 			this.btnGuardar.TabIndex = 17;
 			this.btnGuardar.Text = "Guardar";
 			this.btnGuardar.UseVisualStyleBackColor = true;
+			this.btnGuardar.Click += new System.EventHandler(this.BtnGuardarClick);
 			// 
 			// txtClave
 			// 
-			this.txtClave.Location = new System.Drawing.Point(211, 126);
+			this.txtClave.Location = new System.Drawing.Point(281, 155);
+			this.txtClave.Margin = new System.Windows.Forms.Padding(4);
 			this.txtClave.Name = "txtClave";
-			this.txtClave.Size = new System.Drawing.Size(100, 20);
+			this.txtClave.PasswordChar = '*';
+			this.txtClave.Size = new System.Drawing.Size(132, 22);
 			this.txtClave.TabIndex = 16;
 			// 
 			// txtUsuario
 			// 
-			this.txtUsuario.Location = new System.Drawing.Point(211, 100);
+			this.txtUsuario.Location = new System.Drawing.Point(281, 123);
+			this.txtUsuario.Margin = new System.Windows.Forms.Padding(4);
 			this.txtUsuario.Name = "txtUsuario";
-			this.txtUsuario.Size = new System.Drawing.Size(100, 20);
+			this.txtUsuario.Size = new System.Drawing.Size(132, 22);
 			this.txtUsuario.TabIndex = 15;
 			// 
 			// txtID
 			// 
-			this.txtID.Location = new System.Drawing.Point(211, 74);
+			this.txtID.Location = new System.Drawing.Point(281, 91);
+			this.txtID.Margin = new System.Windows.Forms.Padding(4);
 			this.txtID.Name = "txtID";
-			this.txtID.Size = new System.Drawing.Size(53, 20);
+			this.txtID.Size = new System.Drawing.Size(69, 22);
 			this.txtID.TabIndex = 14;
 			// 
 			// label3
 			// 
 			this.label3.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label3.Location = new System.Drawing.Point(132, 129);
+			this.label3.Location = new System.Drawing.Point(176, 159);
+			this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(82, 23);
+			this.label3.Size = new System.Drawing.Size(109, 28);
 			this.label3.TabIndex = 13;
 			this.label3.Text = "CONTRASEÑA";
 			// 
 			// label2
 			// 
 			this.label2.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(155, 103);
+			this.label2.Location = new System.Drawing.Point(207, 127);
+			this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(59, 23);
+			this.label2.Size = new System.Drawing.Size(79, 28);
 			this.label2.TabIndex = 12;
 			this.label2.Text = "USUARIO";
 			// 
 			// label1
 			// 
 			this.label1.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(184, 74);
+			this.label1.Location = new System.Drawing.Point(245, 91);
+			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(21, 23);
+			this.label1.Size = new System.Drawing.Size(28, 28);
 			this.label1.TabIndex = 11;
 			this.label1.Text = "ID";
 			// 
 			// btnBuscar
 			// 
 			this.btnBuscar.Font = new System.Drawing.Font("Malgun Gothic", 6F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnBuscar.Location = new System.Drawing.Point(317, 151);
+			this.btnBuscar.Location = new System.Drawing.Point(423, 186);
+			this.btnBuscar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnBuscar.Name = "btnBuscar";
-			this.btnBuscar.Size = new System.Drawing.Size(51, 24);
+			this.btnBuscar.Size = new System.Drawing.Size(68, 30);
 			this.btnBuscar.TabIndex = 22;
 			this.btnBuscar.Text = "Buscar";
 			this.btnBuscar.UseVisualStyleBackColor = true;
 			// 
 			// frmUsuarios
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(441, 319);
+			this.ClientSize = new System.Drawing.Size(588, 393);
 			this.Controls.Add(this.btnBuscar);
 			this.Controls.Add(this.dgvUsuarios);
 			this.Controls.Add(this.btnLimpiar);
@@ -175,6 +191,7 @@ namespace proyecto_Final_de_German
 			this.Controls.Add(this.label3);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
+			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "frmUsuarios";
 			this.Text = "frmUsuarios";
 			((System.ComponentModel.ISupportInitialize)(this.dgvUsuarios)).EndInit();
