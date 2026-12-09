@@ -82,6 +82,7 @@ namespace proyecto_Final_de_German
 			this.tsbCerrarSesion.Name = "tsbCerrarSesion";
 			this.tsbCerrarSesion.Size = new System.Drawing.Size(93, 22);
 			this.tsbCerrarSesion.Text = "CerrarSesion";
+			this.tsbCerrarSesion.Click += new System.EventHandler(this.TsbCerrarSesionClick);
 			// 
 			// tsbSalir
 			// 

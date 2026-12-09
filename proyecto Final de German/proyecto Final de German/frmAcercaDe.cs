@@ -38,5 +38,12 @@ namespace proyecto_Final_de_German
 		{
 			Application.Exit();
 		}
+		
+		void Button2Click(object sender, EventArgs e)
+		{
+			MainForm m=new MainForm();
+			m.Show();
+			this.Hide();
+		}
 	}
 }

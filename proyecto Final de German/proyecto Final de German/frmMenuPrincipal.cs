@@ -37,5 +37,21 @@ namespace proyecto_Final_de_German
 				Application.Exit();
 			}
 		}
+		
+		void TsbAcercaDeClick(object sender, EventArgs e)
+		{
+			frmAcercaDe a= new frmAcercaDe();
+			a.Show();
+			this.Hide();
+		}
+		
+		void TsbCerrarSesionClick(object sender, EventArgs e)
+		{
+			DialogResult R = MessageBox.Show("¿Estas seguro que quieres cerrar sesion?" + MessageBoxButtons.YesNo + MessageBoxIcon.Exclamation);
+			if(R == DialogResult.Yes)
+			{
+				Application.Exit();
+			}
+		}
 	}
 }
