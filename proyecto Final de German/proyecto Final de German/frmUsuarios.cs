@@ -38,7 +38,7 @@ namespace proyecto_Final_de_German
 				try 
 				{
 					conn.Open();
-					string query="SELECT Id,Usuario, Clave FROM Usuarios";
+					string query="SELECT Id,Usuario, Contraseña FROM datos";
 					OleDbDataAdapter da = new OleDbDataAdapter(query,conn);
 					DataTable dt = new DataTable();
 					da.Fill(dt);
@@ -68,7 +68,7 @@ namespace proyecto_Final_de_German
 		{
 			if(string.IsNullOrWhiteSpace(txtUsuario.Text) || string.IsNullOrWhiteSpace(txtClave.Text))
 			{
-				MessageBox.Show("Completa usuario y contraseña", " Aviso",MessageBoxButtons.OK,MessageBoxIcon.Warning);
+				MessageBox.Show("Completa Usuario y Contraseña", " Aviso",MessageBoxButtons.OK,MessageBoxIcon.Warning);
 				return;
 			}
 			using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
@@ -76,7 +76,7 @@ namespace proyecto_Final_de_German
 				try
 				{
 					conn.Open();
-					string query = "INSERT INTO Usuarios ( usuario,Clave) VALUES (?,?)";
+					string query = "INSERT INTO datos ( Usuario,Clave) VALUES (?,?)";
 					using ( OleDbCommand cmd = new OleDbCommand(query, conn))
 					{
 						cmd.Parameters.AddWithValue("@Usuario", txtUsuario.Text.Trim());
@@ -105,7 +105,7 @@ namespace proyecto_Final_de_German
 				try
 				{
 					conn.Open();
-					string query = "UPDATE Usuarios SET usuario = ?, Clave = ? WHERE Id = ?";
+					string query = "UPDATE datos SET usuario = ?, Clave = ? WHERE Id = ?";
 					using ( OleDbCommand cmd = new OleDbCommand(query, conn))
 					{
 						//El orden debe coincidir exactamente con los ? de arriba

@@ -46,11 +46,11 @@ namespace proyecto_Final_de_German
 				try
 				{
 					conn.Open();
-					string query = "SELECT COUNT(*) FROM datos WHERE Campo1=? AND Campo2=?";
+					string query = "SELECT COUNT(*) FROM datos WHERE Usuario=? AND Contraseña=?";
 						using (OleDbCommand cmd=new OleDbCommand(query, conn))
 					{
-						cmd.Parameters.AddWithValue("@Campo1",txtUsuario.Text.Trim());
-						cmd.Parameters.AddWithValue("@Campo2",txtContraseña.Text.Trim());
+						cmd.Parameters.AddWithValue("@Usuario",txtUsuario.Text.Trim());
+						cmd.Parameters.AddWithValue("@Contraseña",txtContraseña.Text.Trim());
 						//ExecuteScalarevalue el numero de coincidencias encontradas
 						int coincidencias=Convert.ToInt32(cmd.ExecuteScalar());
 						 if(coincidencias > 0)
