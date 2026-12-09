@@ -114,7 +114,8 @@ namespace proyecto_Final_de_German
 			// 
 			// label6
 			// 
-			this.label6.Location = new System.Drawing.Point(1, 9);
+			this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label6.Location = new System.Drawing.Point(1, 19);
 			this.label6.Name = "label6";
 			this.label6.Size = new System.Drawing.Size(141, 71);
 			this.label6.TabIndex = 7;

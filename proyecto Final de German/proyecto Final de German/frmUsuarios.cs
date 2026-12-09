@@ -33,7 +33,7 @@ namespace proyecto_Final_de_German
 		{
 			
 			if(string.IsNullOrWhiteSpace(txtUsuario.Text) && string.IsNullOrWhiteSpace(txtClave.Text) && string.IsNullOrWhiteSpace(txtID.Text));
-				MessageBox.Show("No hay nada paea borrar");
+				MessageBox.Show("No hay nada para borrar");
 		}
 	}
 }
