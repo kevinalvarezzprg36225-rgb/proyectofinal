@@ -58,6 +58,7 @@ namespace proyecto_Final_de_German
 			this.dgvUsuarios.Name = "dgvUsuarios";
 			this.dgvUsuarios.Size = new System.Drawing.Size(438, 133);
 			this.dgvUsuarios.TabIndex = 21;
+			this.dgvUsuarios.CellClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DgvUsuariosCellClick);
 			// 
 			// btnLimpiar
 			// 
@@ -157,6 +158,7 @@ namespace proyecto_Final_de_German
 			this.btnBuscar.TabIndex = 22;
 			this.btnBuscar.Text = "Buscar";
 			this.btnBuscar.UseVisualStyleBackColor = true;
+			this.btnBuscar.Click += new System.EventHandler(this.BtnBuscarClick);
 			// 
 			// frmUsuarios
 			// 
