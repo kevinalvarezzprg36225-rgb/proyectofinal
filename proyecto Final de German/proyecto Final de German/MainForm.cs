@@ -20,7 +20,7 @@ namespace proyecto_Final_de_German
 	/// </summary>
 	public partial class MainForm : Form
 	{
-		private string cadenaConexion=@"Provider=Microsoft.ACE.OLEDB.12.0;Data Source=" + Application.StartupPath + @"\datos.accdb";
+		private string cadenaConexion=@"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=" + Application.StartupPath + @"\datos.mdb";
 		public MainForm()
 		{
 			//
@@ -46,11 +46,11 @@ namespace proyecto_Final_de_German
 				try
 				{
 					conn.Open();
-					string query = "SELECT COUNT(*) FROM Campo1 WHERE Usuario=? AND clave=?";
+					string query = "SELECT COUNT(*) FROM datos WHERE Campo1=? AND Campo2=?";
 						using (OleDbCommand cmd=new OleDbCommand(query, conn))
 					{
-						cmd.Parameters.AddWithValue("@Usuario",txtUsuario.Text.Trim());
-						cmd.Parameters.AddWithValue("@Clave",txtContraseña.Text.Trim());
+						cmd.Parameters.AddWithValue("@Campo1",txtUsuario.Text.Trim());
+						cmd.Parameters.AddWithValue("@Campo2",txtContraseña.Text.Trim());
 						//ExecuteScalarevalue el numero de coincidencias encontradas
 						int coincidencias=Convert.ToInt32(cmd.ExecuteScalar());
 						 if(coincidencias > 0)
@@ -72,5 +72,7 @@ namespace proyecto_Final_de_German
                  }
              }
 		}
+		
+		
 	}
 }

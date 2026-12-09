@@ -45,6 +45,7 @@ namespace proyecto_Final_de_German
 			this.pictureBox1 = new System.Windows.Forms.PictureBox();
 			this.label5 = new System.Windows.Forms.Label();
 			this.label6 = new System.Windows.Forms.Label();
+			this.button2 = new System.Windows.Forms.Button();
 			((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
 			this.SuspendLayout();
 			// 
@@ -121,11 +122,26 @@ namespace proyecto_Final_de_German
 			this.label6.TabIndex = 7;
 			this.label6.Text = "Integrantes del equipo\r\n";
 			// 
+			// button2
+			// 
+			this.button2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button2.BackgroundImage")));
+			this.button2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+			this.button2.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
+			this.button2.Location = new System.Drawing.Point(367, 184);
+			this.button2.Name = "button2";
+			this.button2.Size = new System.Drawing.Size(149, 70);
+			this.button2.TabIndex = 8;
+			this.button2.Text = "Regresar";
+			this.button2.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
+			this.button2.UseVisualStyleBackColor = true;
+			this.button2.Click += new System.EventHandler(this.Button2Click);
+			// 
 			// frmAcercaDe
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(516, 344);
+			this.Controls.Add(this.button2);
 			this.Controls.Add(this.label6);
 			this.Controls.Add(this.label5);
 			this.Controls.Add(this.pictureBox1);
@@ -140,6 +156,7 @@ namespace proyecto_Final_de_German
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
+		private System.Windows.Forms.Button button2;
 		private System.Windows.Forms.Label label6;
 		private System.Windows.Forms.Label label5;
 		private System.Windows.Forms.PictureBox pictureBox1;
