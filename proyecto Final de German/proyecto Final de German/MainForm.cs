@@ -29,5 +29,10 @@ namespace proyecto_Final_de_German
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void BtnIngresarClick(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }

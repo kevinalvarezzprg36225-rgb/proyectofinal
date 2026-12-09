@@ -65,6 +65,7 @@ namespace proyecto_Final_de_German
 			this.tsbGestion.Name = "tsbGestion";
 			this.tsbGestion.Size = new System.Drawing.Size(67, 22);
 			this.tsbGestion.Text = "Gestion";
+			this.tsbGestion.Click += new System.EventHandler(this.TsbGestionClick);
 			// 
 			// tsbAcercaDe
 			// 
@@ -73,7 +74,6 @@ namespace proyecto_Final_de_German
 			this.tsbAcercaDe.Name = "tsbAcercaDe";
 			this.tsbAcercaDe.Size = new System.Drawing.Size(77, 22);
 			this.tsbAcercaDe.Text = "AcercaDe";
-			this.tsbAcercaDe.Click += new System.EventHandler(this.TsbAcercaDeClick);
 			// 
 			// tsbCerrarSesion
 			// 
@@ -98,6 +98,7 @@ namespace proyecto_Final_de_German
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(419, 338);
 			this.Controls.Add(this.toolStrip1);
+			this.IsMdiContainer = true;
 			this.Name = "frmMenuPrincipal";
 			this.Text = "frmMenuPrincipal";
 			this.toolStrip1.ResumeLayout(false);

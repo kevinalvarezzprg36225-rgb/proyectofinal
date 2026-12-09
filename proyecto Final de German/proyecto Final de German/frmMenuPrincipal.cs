@@ -31,11 +31,25 @@ namespace proyecto_Final_de_German
 		
 		void TsbSalirClick(object sender, EventArgs e)
 		{
-			DialogResult R = MessageBox.Show("¿Estas seguro que quieres salir?" + MessageBoxButtons.YesNo + MessageBoxIcon.Warning);
-			if(R == DialogResult.Yes)
-			{
-				Application.Exit();
-			}
+			DialogResult R = MessageBox.Show(
+             "¿Estas seguro que quieres salir?",
+             "Confirmar salida",
+             MessageBoxButtons.YesNo,
+             MessageBoxIcon.Warning);
+ 
+             if (R == DialogResult.Yes)
+             {
+                 Application.Exit();
+             }
+		}
+		
+		void TsbGestionClick(object sender, EventArgs e)
+		{
+			frmUsuarios user = new frmUsuarios();
+			user.MdiParent=this;
+			user.WindowState=FormWindowState.Maximized;
+			user.Show();
+			this.Size = new Size(457, 358);
 		}
 	}
 }
