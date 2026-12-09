@@ -53,5 +53,12 @@ namespace proyecto_Final_de_German
 				Application.Exit();
 			}
 		}
+		
+		void TsbGestionClick(object sender, EventArgs e)
+		{
+			frmUsuarios l= new frmUsuarios();
+			l.Show();
+			this.Hide();
+		}
 	}
 }

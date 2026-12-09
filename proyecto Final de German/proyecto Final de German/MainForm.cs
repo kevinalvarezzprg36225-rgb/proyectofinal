@@ -56,7 +56,7 @@ namespace proyecto_Final_de_German
 						 if(coincidencias > 0)
                           {
                               MessageBox.Show("¡Bienvenido al sistema, "+ txtUsuario.Text+" !", "Acceso Correcto", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                              frmUsuarios menu = new frmUsuarios();
+                              frmMenuPrincipal menu = new frmMenuPrincipal();
                               menu.Show();
                               this.Hide();
                           }
@@ -74,5 +74,10 @@ namespace proyecto_Final_de_German
 		}
 		
 		
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			Application.Exit();
+		}
 	}
 }

@@ -32,8 +32,8 @@ namespace proyecto_Final_de_German
 		void BtnLimpiarClick(object sender, EventArgs e)
 		{
 			
-			if(string.IsNullOrWhiteSpace(txtUsuario.Text) && string.IsNullOrWhiteSpace(txtClave.Text) && string.IsNullOrWhiteSpace(txtID.Text));
-				MessageBox.Show("No hay nada para borrar");
+			//if(string.IsNullOrWhiteSpace(txtUsuario.Text) && string.IsNullOrWhiteSpace(txtClave.Text) && string.IsNullOrWhiteSpace(txtID.Text));
+				//MessageBox.Show("No hay nada para borrar");
 		}
 	}
 }

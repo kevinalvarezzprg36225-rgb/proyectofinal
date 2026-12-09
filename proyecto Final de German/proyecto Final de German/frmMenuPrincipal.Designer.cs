@@ -47,6 +47,7 @@ namespace proyecto_Final_de_German
 			// 
 			// toolStrip1
 			// 
+			this.toolStrip1.BackColor = System.Drawing.Color.Transparent;
 			this.toolStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
 									this.tsbGestion,
 									this.tsbAcercaDe,
@@ -54,20 +55,23 @@ namespace proyecto_Final_de_German
 									this.tsbSalir});
 			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
 			this.toolStrip1.Name = "toolStrip1";
-			this.toolStrip1.Size = new System.Drawing.Size(419, 25);
+			this.toolStrip1.Size = new System.Drawing.Size(512, 25);
 			this.toolStrip1.TabIndex = 0;
 			this.toolStrip1.Text = "toolStrip1";
 			// 
 			// tsbGestion
 			// 
+			this.tsbGestion.ForeColor = System.Drawing.Color.White;
 			this.tsbGestion.Image = ((System.Drawing.Image)(resources.GetObject("tsbGestion.Image")));
 			this.tsbGestion.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbGestion.Name = "tsbGestion";
 			this.tsbGestion.Size = new System.Drawing.Size(67, 22);
 			this.tsbGestion.Text = "Gestion";
+			this.tsbGestion.Click += new System.EventHandler(this.TsbGestionClick);
 			// 
 			// tsbAcercaDe
 			// 
+			this.tsbAcercaDe.ForeColor = System.Drawing.Color.White;
 			this.tsbAcercaDe.Image = ((System.Drawing.Image)(resources.GetObject("tsbAcercaDe.Image")));
 			this.tsbAcercaDe.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbAcercaDe.Name = "tsbAcercaDe";
@@ -77,6 +81,7 @@ namespace proyecto_Final_de_German
 			// 
 			// tsbCerrarSesion
 			// 
+			this.tsbCerrarSesion.ForeColor = System.Drawing.Color.White;
 			this.tsbCerrarSesion.Image = ((System.Drawing.Image)(resources.GetObject("tsbCerrarSesion.Image")));
 			this.tsbCerrarSesion.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbCerrarSesion.Name = "tsbCerrarSesion";
@@ -86,6 +91,7 @@ namespace proyecto_Final_de_German
 			// 
 			// tsbSalir
 			// 
+			this.tsbSalir.ForeColor = System.Drawing.Color.White;
 			this.tsbSalir.Image = ((System.Drawing.Image)(resources.GetObject("tsbSalir.Image")));
 			this.tsbSalir.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.tsbSalir.Name = "tsbSalir";
@@ -97,8 +103,11 @@ namespace proyecto_Final_de_German
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(419, 338);
+			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+			this.ClientSize = new System.Drawing.Size(512, 338);
 			this.Controls.Add(this.toolStrip1);
+			this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.None;
 			this.Name = "frmMenuPrincipal";
 			this.Text = "frmMenuPrincipal";
 			this.toolStrip1.ResumeLayout(false);
