@@ -28,5 +28,14 @@ namespace proyecto_Final_de_German
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void TsbSalirClick(object sender, EventArgs e)
+		{
+			DialogResult R = MessageBox.Show("¿Estas seguro que quieres salir?" + MessageBoxButtons.YesNo + MessageBoxIcon.Warning);
+			if(R == DialogResult.Yes)
+			{
+				Application.Exit();
+			}
+		}
 	}
 }

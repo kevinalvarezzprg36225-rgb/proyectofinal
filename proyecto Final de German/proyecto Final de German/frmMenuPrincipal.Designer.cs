@@ -73,6 +73,7 @@ namespace proyecto_Final_de_German
 			this.tsbAcercaDe.Name = "tsbAcercaDe";
 			this.tsbAcercaDe.Size = new System.Drawing.Size(77, 22);
 			this.tsbAcercaDe.Text = "AcercaDe";
+			this.tsbAcercaDe.Click += new System.EventHandler(this.TsbAcercaDeClick);
 			// 
 			// tsbCerrarSesion
 			// 
@@ -89,6 +90,7 @@ namespace proyecto_Final_de_German
 			this.tsbSalir.Name = "tsbSalir";
 			this.tsbSalir.Size = new System.Drawing.Size(49, 22);
 			this.tsbSalir.Text = "Salir";
+			this.tsbSalir.Click += new System.EventHandler(this.TsbSalirClick);
 			// 
 			// frmMenuPrincipal
 			// 
