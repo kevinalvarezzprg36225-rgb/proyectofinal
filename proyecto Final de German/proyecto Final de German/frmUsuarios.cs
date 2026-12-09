@@ -56,6 +56,12 @@ namespace proyecto_Final_de_German
 			
 			if(string.IsNullOrWhiteSpace(txtUsuario.Text) && string.IsNullOrWhiteSpace(txtClave.Text) && string.IsNullOrWhiteSpace(txtID.Text))
 				MessageBox.Show("No hay nada para borrar");
+			else
+			{
+				txtClave.Clear();
+				txtID.Clear();
+				txtUsuario.Clear();
+			}
 		}
 		
 		void BtnGuardarClick(object sender, EventArgs e)
