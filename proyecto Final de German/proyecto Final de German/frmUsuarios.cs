@@ -139,5 +139,10 @@ namespace proyecto_Final_de_German
 				txtClave.Text = fila.Cells["Contraseña"].Value.ToString();
 			}
 		}
+		
+		void BtnEliminarClick(object sender, EventArgs e)
+		{
+			
+		}
 		}
 	}

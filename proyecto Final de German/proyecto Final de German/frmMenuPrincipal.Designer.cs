@@ -65,6 +65,7 @@ namespace proyecto_Final_de_German
 			this.tsbGestion.Name = "tsbGestion";
 			this.tsbGestion.Size = new System.Drawing.Size(67, 22);
 			this.tsbGestion.Text = "Gestion";
+			this.tsbGestion.Click += new System.EventHandler(this.TsbGestionClick);
 			// 
 			// tsbAcercaDe
 			// 
