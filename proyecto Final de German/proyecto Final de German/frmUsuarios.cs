@@ -176,8 +176,38 @@ namespace proyecto_Final_de_German
 		
 		void BtnBuscarClick(object sender, EventArgs e)
 		{
-			    
-		}
-		}
+			string consulta = "SELECT * FROM datos WHERE Id = ?";
+			using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
+			{
+   	 		try
+    		{
+        		conn.Open();
+        		OleDbCommand comando = new OleDbCommand(consulta, conn);
+        		comando.Parameters.AddWithValue("?", txtID.Text);
+        		OleDbDataReader lector = comando.ExecuteReader();
+        		if (lector.Read())
+        		{
+           		 txtUsuario.Text = lector["Usuario"].ToString();
+            	 txtClave.Text = lector["Contraseña"].ToString();
+        		}
+        		else
+        		{
+            		MessageBox.Show("Ingrese porfavor un ID para poder encontrar al usuario :3 .");
+            		txtUsuario.Clear();
+            		txtClave.Clear();
+        		}
+       			 lector.Close();
+        		 conn.Close();
+    }
+    catch (Exception error)
+    {
+        MessageBox.Show("Error al buscar: " + error.Message);	    
+		
+		
 	}
+	}
+}
+	}
+}
+	
 
