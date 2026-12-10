@@ -173,6 +173,11 @@ namespace proyecto_Final_de_German
          }
 		
 		
+		
+		void BtnBuscarClick(object sender, EventArgs e)
+		{
+			    
+		}
 		}
 	}
 

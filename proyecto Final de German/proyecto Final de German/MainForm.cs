@@ -46,7 +46,7 @@ namespace proyecto_Final_de_German
 				try
 				{
 					conn.Open();
-					string query = "SELECT COUNT(*) FROM datos WHERE Usuario=? AND contraseña=?";
+					string query = "SELECT COUNT(*) FROM datos WHERE Usuario=? AND Contraseña=?";
 						using (OleDbCommand cmd=new OleDbCommand(query, conn))
 					{
 						cmd.Parameters.AddWithValue("@Usuario",txtUsuario.Text.Trim());
