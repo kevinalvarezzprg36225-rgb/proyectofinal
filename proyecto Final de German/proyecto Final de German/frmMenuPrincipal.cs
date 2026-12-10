@@ -47,11 +47,20 @@ namespace proyecto_Final_de_German
 		
 		void TsbCerrarSesionClick(object sender, EventArgs e)
 		{
-			DialogResult R = MessageBox.Show("¿Estas seguro que quieres cerrar sesion?" + MessageBoxButtons.YesNo + MessageBoxIcon.Exclamation);
+			DialogResult R = MessageBox.Show("¿Estas seguro que quieres cerrar sesion?", "x",MessageBoxButtons.YesNo,MessageBoxIcon.Exclamation);
 			if(R == DialogResult.Yes)
 			{
-				Application.Exit();
+				MainForm m= new MainForm();
+				m.Show();
+				this.Hide();
 			}
+		}
+		
+		void TsbGestionClick(object sender, EventArgs e)
+		{
+			frmUsuarios n= new frmUsuarios();
+			n.Show();
+			this.Hide();
 		}
 	}
 }
