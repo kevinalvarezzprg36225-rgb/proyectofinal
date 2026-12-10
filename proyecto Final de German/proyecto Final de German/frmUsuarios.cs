@@ -56,11 +56,8 @@ namespace proyecto_Final_de_German
 			
 			if(string.IsNullOrWhiteSpace(txtUsuario.Text) && string.IsNullOrWhiteSpace(txtClave.Text) && string.IsNullOrWhiteSpace(txtID.Text))
 				MessageBox.Show("No hay nada para borrar");
-			else
-			{
-				txtClave.Clear();
-				txtID.Clear();
-				txtUsuario.Clear();
+			else{
+				LimpiarCampos();
 			}
 		}
 		
@@ -76,11 +73,11 @@ namespace proyecto_Final_de_German
 				try
 				{
 					conn.Open();
-					string query = "INSERT INTO datos ( Usuario,Clave) VALUES (?,?)";
+					string query = "INSERT INTO datos ( Usuario,Contraseña) VALUES (?,?)";
 					using ( OleDbCommand cmd = new OleDbCommand(query, conn))
 					{
 						cmd.Parameters.AddWithValue("@Usuario", txtUsuario.Text.Trim());
-						cmd.Parameters.AddWithValue("@Clave",txtClave.Text.Trim());
+						cmd.Parameters.AddWithValue("@Contraseña",txtClave.Text.Trim());
 						cmd.ExecuteNonQuery();
 						MessageBox.Show("Usuario registrado correctamente","Exito",MessageBoxButtons.OK,MessageBoxIcon.Information);
 					}
@@ -105,12 +102,12 @@ namespace proyecto_Final_de_German
 				try
 				{
 					conn.Open();
-					string query = "UPDATE datos SET usuario = ?, Clave = ? WHERE Id = ?";
+					string query = "UPDATE datos SET usuario = ?, Contraseña = ? WHERE Id = ?";
 					using ( OleDbCommand cmd = new OleDbCommand(query, conn))
 					{
 						//El orden debe coincidir exactamente con los ? de arriba
 						cmd.Parameters.AddWithValue("@Usuario", txtUsuario.Text.Trim());
-						cmd.Parameters.AddWithValue("@Clave",txtClave.Text.Trim());
+						cmd.Parameters.AddWithValue("@Contraseña",txtClave.Text.Trim());
 						cmd.Parameters.AddWithValue("@Id", Convert.ToInt32(txtID.Text));
 						cmd.ExecuteNonQuery();
 						MessageBox.Show("Usuario actualizado","Exito",MessageBoxButtons.OK,MessageBoxIcon.Information);
@@ -139,7 +136,7 @@ namespace proyecto_Final_de_German
 				DataGridViewRow fila = dgvUsuarios.Rows[e.RowIndex];
 				txtID.Text = fila.Cells["Id"].Value.ToString();
 				txtUsuario.Text = fila.Cells["Usuario"].Value.ToString();
-				txtClave.Text = fila.Cells["Clave"].Value.ToString();
+				txtClave.Text = fila.Cells["Contraseña"].Value.ToString();
 			}
 		}
 		}
