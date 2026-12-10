@@ -162,6 +162,7 @@ namespace proyecto_Final_de_German
 			this.btnBuscar.TabIndex = 22;
 			this.btnBuscar.Text = "Buscar";
 			this.btnBuscar.UseVisualStyleBackColor = true;
+			//this.btnBuscar.Click += new System.EventHandler(this.BtnBuscarClick);
 			// 
 			// frmUsuarios
 			// 
