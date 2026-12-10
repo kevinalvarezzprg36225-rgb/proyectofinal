@@ -144,5 +144,17 @@ namespace proyecto_Final_de_German
 		{
 			
 		}
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			Application.Exit();
+		}
+		
+		void Button2Click(object sender, EventArgs e)
+		{
+			frmMenuPrincipal menu = new frmMenuPrincipal();
+			menu.Show();
+			this.Hide();
+		}
 		}
 	}

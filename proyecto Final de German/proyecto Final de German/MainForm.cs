@@ -74,5 +74,10 @@ namespace proyecto_Final_de_German
 		}
 		
 		
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			Application.Exit();
+		}
 	}
 }
