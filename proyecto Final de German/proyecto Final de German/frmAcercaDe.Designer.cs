@@ -51,34 +51,38 @@ namespace proyecto_Final_de_German
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(1, 103);
+			this.label1.Location = new System.Drawing.Point(1, 127);
+			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(153, 23);
+			this.label1.Size = new System.Drawing.Size(204, 28);
 			this.label1.TabIndex = 0;
 			this.label1.Text = "Kevin Alvarez Zavala";
 			// 
 			// label2
 			// 
-			this.label2.Location = new System.Drawing.Point(1, 139);
+			this.label2.Location = new System.Drawing.Point(1, 171);
+			this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(180, 23);
+			this.label2.Size = new System.Drawing.Size(240, 28);
 			this.label2.TabIndex = 1;
 			this.label2.Text = "Brandon Jesus Carapia Hernander";
 			// 
 			// label3
 			// 
-			this.label3.Location = new System.Drawing.Point(2, 171);
+			this.label3.Location = new System.Drawing.Point(3, 210);
+			this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(128, 23);
+			this.label3.Size = new System.Drawing.Size(171, 28);
 			this.label3.TabIndex = 2;
 			this.label3.Text = "Andryw Cornejo Nuñez";
 			// 
 			// button1
 			// 
 			this.button1.Image = ((System.Drawing.Image)(resources.GetObject("button1.Image")));
-			this.button1.Location = new System.Drawing.Point(367, 285);
+			this.button1.Location = new System.Drawing.Point(489, 351);
+			this.button1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(149, 60);
+			this.button1.Size = new System.Drawing.Size(199, 74);
 			this.button1.TabIndex = 3;
 			this.button1.Text = "Salir";
 			this.button1.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
@@ -87,16 +91,18 @@ namespace proyecto_Final_de_German
 			// 
 			// label4
 			// 
-			this.label4.Location = new System.Drawing.Point(2, 194);
+			this.label4.Location = new System.Drawing.Point(3, 239);
+			this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(100, 27);
+			this.label4.Size = new System.Drawing.Size(133, 33);
 			this.label4.TabIndex = 4;
 			this.label4.Text = "Dilan Garcia Parra";
 			// 
 			// pictureBox1
 			// 
 			this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-			this.pictureBox1.Location = new System.Drawing.Point(196, -5);
+			this.pictureBox1.Location = new System.Drawing.Point(261, -6);
+			this.pictureBox1.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.pictureBox1.Name = "pictureBox1";
 			this.pictureBox1.Size = new System.Drawing.Size(320, 131);
 			this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.AutoSize;
@@ -106,9 +112,10 @@ namespace proyecto_Final_de_German
 			// 
 			// label5
 			// 
-			this.label5.Location = new System.Drawing.Point(1, 282);
+			this.label5.Location = new System.Drawing.Point(1, 347);
+			this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(318, 63);
+			this.label5.Size = new System.Drawing.Size(424, 78);
 			this.label5.TabIndex = 6;
 			this.label5.Text = "Asignatura: Metodologias Agiles\r\nAsignatura: Emplea Frameworks Para El Desarrollo" +
 			" De Software\r\n";
@@ -116,9 +123,10 @@ namespace proyecto_Final_de_German
 			// label6
 			// 
 			this.label6.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label6.Location = new System.Drawing.Point(1, 19);
+			this.label6.Location = new System.Drawing.Point(1, 23);
+			this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label6.Name = "label6";
-			this.label6.Size = new System.Drawing.Size(141, 71);
+			this.label6.Size = new System.Drawing.Size(188, 87);
 			this.label6.TabIndex = 7;
 			this.label6.Text = "Integrantes del equipo\r\n";
 			// 
@@ -127,9 +135,10 @@ namespace proyecto_Final_de_German
 			this.button2.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("button2.BackgroundImage")));
 			this.button2.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
 			this.button2.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft;
-			this.button2.Location = new System.Drawing.Point(367, 184);
+			this.button2.Location = new System.Drawing.Point(568, 226);
+			this.button2.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.button2.Name = "button2";
-			this.button2.Size = new System.Drawing.Size(149, 70);
+			this.button2.Size = new System.Drawing.Size(120, 86);
 			this.button2.TabIndex = 8;
 			this.button2.Text = "Regresar";
 			this.button2.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
@@ -138,9 +147,9 @@ namespace proyecto_Final_de_German
 			// 
 			// frmAcercaDe
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(516, 344);
+			this.ClientSize = new System.Drawing.Size(688, 423);
 			this.Controls.Add(this.button2);
 			this.Controls.Add(this.label6);
 			this.Controls.Add(this.label5);
@@ -150,6 +159,7 @@ namespace proyecto_Final_de_German
 			this.Controls.Add(this.label3);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
+			this.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
 			this.Name = "frmAcercaDe";
 			this.Text = "frmAcercaDe";
 			((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
