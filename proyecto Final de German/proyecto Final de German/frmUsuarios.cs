@@ -142,7 +142,37 @@ namespace proyecto_Final_de_German
 		
 		void BtnEliminarClick(object sender, EventArgs e)
 		{
-			
-		}
+			if(string.IsNullOrWhiteSpace(txtID.Text))
+             {
+                 MessageBox.Show("Selecciona un usuario de la tabla primero","Aviso",MessageBoxButtons.OK,MessageBoxIcon.Warning);
+                 return;
+             }
+             DialogResult confirmacion = MessageBox.Show("¿Seguro que deseas eliminar este usuario?","Conformar",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
+             if(confirmacion == DialogResult.No)
+                 return;
+             using(OleDbConnection conn = new OleDbConnection(cadenaConexion))
+             {
+                 try
+                 {
+                     conn.Open();
+                     string query = "DELETE FROM datos WHERE Id = ?";
+                     using(OleDbCommand cmd = new OleDbCommand(query,conn))
+                     {
+                         cmd.Parameters.AddWithValue("@Id", Convert.ToInt32(txtID.Text));
+                         cmd.ExecuteNonQuery();
+                         MessageBox.Show("Usuario eliminado","Exito",MessageBoxButtons.OK,MessageBoxIcon.Information);
+                         LimpiarCampos();
+                         CargarDatos();
+                     }
+                 }
+                 catch (Exception ex)
+                 {
+                     MessageBox.Show("Error al eliminar:\n"+ ex.Message,"Error",MessageBoxButtons.OK,MessageBoxIcon.Error);
+                 }
+             }
+         }
+		
+		
 		}
 	}
+
