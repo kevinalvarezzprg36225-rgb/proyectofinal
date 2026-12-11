@@ -49,7 +49,7 @@ namespace proyecto_Final_de_German
 			// pictureBox1
 			// 
 			this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-			this.pictureBox1.Location = new System.Drawing.Point(225, 1);
+			this.pictureBox1.Location = new System.Drawing.Point(227, -1);
 			this.pictureBox1.Name = "pictureBox1";
 			this.pictureBox1.Size = new System.Drawing.Size(133, 109);
 			this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -69,7 +69,7 @@ namespace proyecto_Final_de_German
 			// 
 			// txtContraseña
 			// 
-			this.txtContraseña.Location = new System.Drawing.Point(99, 64);
+			this.txtContraseña.Location = new System.Drawing.Point(99, 58);
 			this.txtContraseña.Name = "txtContraseña";
 			this.txtContraseña.PasswordChar = '*';
 			this.txtContraseña.Size = new System.Drawing.Size(100, 20);
