@@ -41,9 +41,7 @@ namespace proyecto_Final_de_German
 		
 		void Button2Click(object sender, EventArgs e)
 		{
-			frmMenuPrincipal menu=new frmMenuPrincipal();
-			menu.Show();
-			this.Hide();
+			this.Close();
 		}
 	}
 }

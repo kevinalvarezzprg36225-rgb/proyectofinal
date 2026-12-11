@@ -100,8 +100,11 @@ namespace proyecto_Final_de_German
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(419, 338);
 			this.Controls.Add(this.toolStrip1);
+			this.IsMdiContainer = true;
 			this.Name = "frmMenuPrincipal";
+			this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
 			this.Text = "frmMenuPrincipal";
+			this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
 			this.toolStrip1.ResumeLayout(false);
 			this.toolStrip1.PerformLayout();
 			this.ResumeLayout(false);

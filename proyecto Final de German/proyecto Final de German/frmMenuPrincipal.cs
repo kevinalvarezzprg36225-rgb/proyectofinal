@@ -17,6 +17,8 @@ namespace proyecto_Final_de_German
 	/// </summary>
 	public partial class frmMenuPrincipal : Form
 	{
+		frmAcercaDe a = null;
+		frmUsuarios n = null;
 		public frmMenuPrincipal()
 		{
 			//
@@ -31,18 +33,28 @@ namespace proyecto_Final_de_German
 		
 		void TsbSalirClick(object sender, EventArgs e)
 		{
-			DialogResult R = MessageBox.Show("¿Estas seguro que quieres salir?" + MessageBoxButtons.YesNo + MessageBoxIcon.Warning);
-			if(R == DialogResult.Yes)
+			DialogResult re = MessageBox.Show("¿Estas seguro que quieres salir?", "x",MessageBoxButtons.YesNo,MessageBoxIcon.Exclamation);
+			if(re == DialogResult.Yes)
 			{
 				Application.Exit();
 			}
 		}
 		
 		void TsbAcercaDeClick(object sender, EventArgs e)
-		{
-			frmAcercaDe a= new frmAcercaDe();
-			a.Show();
-			this.Hide();
+		{	
+			if (a == null || a.IsDisposed)
+			{
+				a = new frmAcercaDe();
+				a.MdiParent = this;
+				a.WindowState = FormWindowState.Maximized;
+				a.Show();
+			}
+			else
+			{
+				a.WindowState = FormWindowState.Maximized;
+				a.BringToFront();
+				a.Activate();
+			}
 		}
 		
 		void TsbCerrarSesionClick(object sender, EventArgs e)
@@ -58,9 +70,19 @@ namespace proyecto_Final_de_German
 		
 		void TsbGestionClick(object sender, EventArgs e)
 		{
-			frmUsuarios n= new frmUsuarios();
-			n.Show();
-			this.Hide();
+			if (n == null || n.IsDisposed)
+			{
+				n = new frmUsuarios();
+				n.MdiParent = this;
+				n.WindowState = FormWindowState.Maximized;
+				n.Show();
+			}
+			else
+			{
+				n.WindowState = FormWindowState.Maximized;
+				n.BringToFront();
+				n.Activate();
+			}
 		}
 	}
 }

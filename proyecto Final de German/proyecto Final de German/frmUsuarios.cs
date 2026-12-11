@@ -207,6 +207,11 @@ namespace proyecto_Final_de_German
 	}
 	}
 }
+		
+		void BtnRegresarClick(object sender, EventArgs e)
+		{
+			this.Close();
+		}
 	}
 }
 	
